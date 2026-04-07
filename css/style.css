@@ -1,0 +1,55 @@
+body {
+    background-color: #F4D06F;
+    /* Amarelo pastel */
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    background-color: #FFF8DC;
+    /* Bege mais claro */
+}
+
+/* Links do menu */
+.navbar-light .navbar-nav .nav-link {
+    color: rgb(65, 53, 37);
+    /* marrom suave */
+    font-weight: 600;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #e63946;
+
+    /* vermelho para destaque no hover */
+}
+
+.card {
+    background-color: #F5F5DC;
+    /* Bege */
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+}
+
+#diferenciais {
+    background-color: #F4D06F;
+    /* mesmo tom do body */
+}
+
+#diferenciais .card {
+    background-color: #F5F5DC;
+    /* bege */
+}
+
+footer {
+    background-color: #F4D06F;
+    color: #fff;
+    padding: 20px;
+}
+
+P {
+    color: rgb(65, 53, 37);
+}
